@@ -1,0 +1,84 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\david\\Desktop\\FinalProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|FinalProject||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{346FD6E7-EC37-43C2-A8D4-D952670FA78D}|FinalProject\\FinalProject.csproj|c:\\users\\david\\desktop\\finalproject\\finalproject\\mainpage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{346FD6E7-EC37-43C2-A8D4-D952670FA78D}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\mainpage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{346FD6E7-EC37-43C2-A8D4-D952670FA78D}|FinalProject\\FinalProject.csproj|C:\\Users\\david\\Desktop\\FinalProject\\finalproject\\app_start\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{346FD6E7-EC37-43C2-A8D4-D952670FA78D}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\app_start\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{346FD6E7-EC37-43C2-A8D4-D952670FA78D}|FinalProject\\FinalProject.csproj|C:\\Users\\david\\Desktop\\FinalProject\\finalproject\\editpage.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{346FD6E7-EC37-43C2-A8D4-D952670FA78D}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\editpage.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FinalProject",
+              "DocumentMoniker": "C:\\Users\\david\\Desktop\\FinalProject\\FinalProject\\FinalProject.csproj",
+              "RelativeDocumentMoniker": "FinalProject\\FinalProject.csproj",
+              "ToolTip": "C:\\Users\\david\\Desktop\\FinalProject\\FinalProject\\FinalProject.csproj",
+              "RelativeToolTip": "FinalProject\\FinalProject.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2024-06-25T12:15:48.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.aspx",
+              "DocumentMoniker": "C:\\Users\\david\\Desktop\\FinalProject\\FinalProject\\MainPage.aspx",
+              "RelativeDocumentMoniker": "FinalProject\\MainPage.aspx",
+              "ToolTip": "C:\\Users\\david\\Desktop\\FinalProject\\FinalProject\\MainPage.aspx",
+              "RelativeToolTip": "FinalProject\\MainPage.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-06-25T12:02:03.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EditPage.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\david\\Desktop\\FinalProject\\FinalProject\\EditPage.aspx.cs",
+              "RelativeDocumentMoniker": "FinalProject\\EditPage.aspx.cs",
+              "ToolTip": "C:\\Users\\david\\Desktop\\FinalProject\\FinalProject\\EditPage.aspx.cs",
+              "RelativeToolTip": "FinalProject\\EditPage.aspx.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAswBQAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-25T12:00:53.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Helper.cs",
+              "DocumentMoniker": "C:\\Users\\david\\Desktop\\FinalProject\\FinalProject\\App_Start\\Helper.cs",
+              "RelativeDocumentMoniker": "FinalProject\\App_Start\\Helper.cs",
+              "ToolTip": "C:\\Users\\david\\Desktop\\FinalProject\\FinalProject\\App_Start\\Helper.cs",
+              "RelativeToolTip": "FinalProject\\App_Start\\Helper.cs",
+              "ViewState": "AQIAADAAAAAAAAAAAAAowE0AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-25T11:59:16.861Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

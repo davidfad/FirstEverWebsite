@@ -1,0 +1,86 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="MasterMain.master.cs" Inherits="FinalProject.MasterMain" %>
+<%@ Import Namespace="System.Data" %>
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <style>
+        body {
+            margin:0;
+            background-color:#00ff34;
+        }
+        ul
+        {
+            list-style-type: none;
+            margin:0;
+            padding:0;
+            overflow:hidden;
+            background-color: #333;
+            top:0;
+            width:100%;
+        }
+        li
+        {
+            float: left;
+            border-right: 1px solid #bbb;
+        }
+        li:last-child {
+                border-right: none;
+            }
+
+            li a {
+                display: block;
+                color: white;
+                text-align: center;
+                padding: 14px 16px;
+                text-decoration: none;
+                font-size:24px;
+            }
+
+                li a:hover:not(.active) {
+                    background-color: black;
+                }
+
+        .active {
+            background-color: #4CAF50;
+        }
+    </style>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    
+</head>
+<body>
+            <ul>
+        <li><a class="active" href="MainPage.aspx">דף הבית</a></li>
+        <li id="myTime" style="font-size:47px; border-right:none; color:white; "></li>
+
+                   <%if(Session["UserRow"]==null)
+                               {%>
+        <li style="float:right"><a href="LoginPage.aspx">התחבר</a></li>
+                               <%}
+                                   else
+    { %>
+       <li style="float:right"><a href="LogOutPage.aspx" >התנתק</a></li>
+       <li><a href="PhotoPage.aspx">אלבום תמונות</a></li>
+       <li style="float:right"><a href="EditPage.aspx">עדכון פרטים</a></li>
+               <% }
+                   if (Session["UserRow"] != null)
+                   {
+                       if ((bool)Session["IsAdmin"] != true)
+                       {
+                           {%>
+       <li style="float:right"><a href="PrintTable.aspx" >ניהול משתמשים</a></li>
+                   <%} msg += " | Admin Account";
+    }        
+                   } %>
+     
+    </ul>
+    <p style="font-size:20px">
+    <%=msg %>
+    </p>
+            <br />
+            <br />
+</body>
+</html>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
